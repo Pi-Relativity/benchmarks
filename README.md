@@ -1,2 +1,60 @@
-# pi-relativity-
-Pi Relativity: Interactive Simulation &amp; Numerical Benchmark Suite
+# Pi Relativity: Interactive Numerical Benchmarks & Lattice Simulations
+
+[![Zenodo Community](https://shields.io)](https://zenodo.org)
+[![License: MIT](https://shields.io)](LICENSE)
+[![Python 3.9+](https://shields.io)](https://python.org)
+
+Companion simulation suite and numerical benchmark code for the six-part ***Pi Relativity*** treatise series by **James E. McClure** (Independent Researcher, London, United Kingdom).
+
+Grounded in the **Axiom of Fundamental Discreteness** ($\ell_{\mathrm{origins}} > 0$, $\Delta t_{\mathrm{origins}} > 0$) and the **Invariant Cursor Axiom** ($c = \ell_{\mathrm{origins}} / \Delta t_{\mathrm{origins}}$), *Pi Relativity* replaces infinitely divisible continua with a bounded six-fold hexagonal to regular-tetrahedral ($N = 4$) simplicial ledger governed by the irreducible transcendental perimeter remainder:
+
+$$\epsilon_0 = 2\pi - 6 \approx 0.283185307$$
+
+---
+
+## Quick Start
+
+### 1. Install Dependencies
+Only standard scientific Python libraries (`numpy` and `matplotlib`) are required:
+
+```bash
+pip install numpy matplotlib
+```
+
+### 2. Run the Benchmark Suite
+```bash
+python pi_relativity_sim.py
+```
+
+Running the script reproduces exact numerical tables from Papers IV–VI in your terminal and generates a three-panel summary plot (`pi_relativity_benchmarks.png`):
+1. **Discrete Geometry (Paper IV):** Benchmarks the closed-form $\epsilon_0$-scaled elliptical perimeter ansatz against the exact complete elliptic integral $4E(e)$ across eccentricities $e \in [0, 0.99]$.
+2. **Singularity-Free Three-Body Gravitation (Paper V):** Simulates a simultaneous triple close encounter ($\beta_\infty = 0.10$, $r_1 = r_2 = 1.01\,R_s$, $r_3 = 2.00\,R_s$), contrasting Newtonian unphysical superluminal divergence ($v_{\mathrm{Newt}}/c = 1.578$) against *Pi Relativity*'s saturating shared strain potential ($\Phi_{\mathrm{shared}} = 0.499975 < \tfrac{1}{2}$, $v_{\mathrm{peak}}/c = 0.999976 < 1$).
+3. **Discrete Thermodynamics & Horizon Area Scaling (Paper VI):** Computes exact discrete equipartition and low-temperature freeze-out on an 8-cell ($k = 2$, $H_1 + H_2 = 8$) tetrahedral cluster, alongside centered-hexagonal horizon area scaling ($H_{k_s} = 3k_s(k_s-1)+1 \propto A/\ell_{\mathrm{origins}}^2$).
+
+---
+
+## The Six-Part Treatise Series
+
+All six preprints are archived with open-access DOIs in the **[Pi Relativity Zenodo Community](https://zenodo.org)**:
+
+1. **Paper I — Foundational Treatise:** *Pi Relativity: The Transcendental Arithmetic of the Cosmos* (`10.5281/zenodo.24122393`)
+2. **Paper II — Electrodynamics:** *The Electrodynamics of Pi Relativity: Chiral Phase Bifurcation and the Geometric Origin of Elementary Charge* (`10.5281/zenodo.24186349`)
+3. **Paper III — Magnetostatics:** *Magnetism and the Lorentz Force in Pi Relativity: Chiral Phase Circulation, Non-Thermal Residual Strain, and Transverse Cursor-Latency Torque* (`10.5281/zenodo.24407631`)
+4. **Paper IV — Discrete Geometry:** *The Discrete Geometry of Pi Relativity: Transcendental Remainder $\epsilon_0 = 2\pi - 6$, Hexagonal–Simplicial Closure, and Bounded Cursor Kinematics* (`10.5281/zenodo.24573357`)
+5. **Paper V — Three-Body Gravitation:** *The Gravitational Three-Body Problem in Pi Relativity: Singularity-Free Simplicial Refraction, Shared Volumetric Strain Ledgers, and Bounded Multi-Body Dynamics* (`10.5281/zenodo.24573547`)
+6. **Paper VI — Discrete Thermodynamics:** *The Discrete Thermodynamics of Pi Relativity: Countable Simplicial Microstates, Irreversible $\epsilon_0$ Dispersal, and Horizon Area-Law Entropy* (Available in the [Zenodo Community](https://zenodo.org))
+
+---
+
+## Citation
+
+If you use or build upon this simulation code or the underlying discrete ledger framework, please cite:
+
+```bibtex
+@misc{McClure2026_PiRelativitySim,
+  author       = {McClure, James E.},
+  title        = {Pi Relativity: Interactive Numerical Benchmarks and Lattice Simulations},
+  year         = {2026},
+  publisher    = {GitHub / Zenodo},
+  howpublished \(= {\url{https://zenodo.org}} \)}
+```
