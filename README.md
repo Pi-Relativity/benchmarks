@@ -1,8 +1,10 @@
 # Pi Relativity: Interactive Numerical Benchmarks & Lattice Simulations
 
+[!10.5281/zenodo.24658119 (https://zenodo.org)](https://doi.org)
 [![Zenodo Community](https://shields.io)](https://zenodo.org)
 [![License: MIT](https://shields.io)](LICENSE)
 [![Python 3.9+](https://shields.io)](https://python.org)
+
 
 Companion simulation suite and numerical benchmark code for the six-part ***Pi Relativity*** treatise series by **James E. McClure** (Independent Researcher, London, United Kingdom).
 
@@ -56,5 +58,6 @@ If you use or build upon this simulation code or the underlying discrete ledger 
   title        = {Pi Relativity: Interactive Numerical Benchmarks and Lattice Simulations},
   year         = {2026},
   publisher    = {GitHub / Zenodo},
+  doi          = {10.5281/zenodo.24658119},
   howpublished \(= {\url{https://zenodo.org}} \)}
 ```
