@@ -44,15 +44,17 @@ def run_perihelion_benchmarks():
     print("1. PERIHELION PRECESSION BENCHMARK (Weak-Field Simplicial Refraction vs. GR)")
     print("-" * 76)
     planets = [
-        ("Mercury", 5.7909e10, 0.205630, 87.969, 42.981),
-        ("Venus",   1.0821e11, 0.006772, 224.701, 8.625),
-        ("Earth",   1.4960e11, 0.016708, 365.256, 3.839),
+        ("Mercury", 5.790905e10, 0.20563069, 87.969257),
+        ("Venus",   1.082080e11, 0.00677323, 224.70069),
+        ("Earth",   1.495980e11, 0.01671022, 365.25636),
     ]
     print(f"{'Body':<10} | {'a (10^9 m)':>11} | {'Eccentricity':>12} | {'Pi Rel (\"/cy)':>14} | {'GR Exact (\"/cy)':>15}")
     print("-" * 76)
-    for name, a_m, ecc, period, gr_ref in planets:
+    for name, a_m, ecc, period in planets:
         pred = perihelion_advance_arcsec_per_century(a_m, ecc, period)
-        print(f"{name:<10} | {a_m/1e9:11.3f} | {ecc:12.6f} | {pred:14.3f} | {gr_ref:15.3f}")
+        # Standard GR weak-field post-Newtonian formula: 6*pi*G*M / (a*(1-e^2)*c^2)
+        gr_exact = (6.0 * np.pi * G * M_SUN / (a_m * (1.0 - np.square(ecc)) * np.square(C))) * (36525.0 / period) * ARCSEC_PER_RAD
+        print(f"{name:<10} | {a_m/1e9:11.3f} | {ecc:12.6f} | {pred:14.3f} | {gr_exact:15.3f}")
     print()
 
 
