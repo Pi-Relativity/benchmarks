@@ -1,5 +1,3 @@
-`https://github.com/Pi-Relativity/pi-relativity-sim`
-```markdown
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity-sim/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
 # Pi Relativity: Interactive Numerical Benchmarks & Lattice Simulations
