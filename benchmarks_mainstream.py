@@ -96,14 +96,13 @@ def run_gps_clock_benchmark():
     rs_earth = schwarzschild_radius(M_EARTH)
 
     # Fractional cursor tick shifts relative to infinity (geopotential + kinematic)
-    w0_wgs84 = 62636851.7146  # Official WGS-84 sea-level geopotential (m^2/s^2, includes J2 oblateness)
+    w0_wgs84 = 62636851.7146  # WGS-84 rotating sea-level geopotential (m^2/s^2, includes J2 + rotation)
     grav_shift_ground = -w0_wgs84 / np.square(C)
     grav_shift_gps = -0.5 * rs_earth / r_gps
-    kin_shift_ground = -0.5 * np.square(v_equator / C)
     kin_shift_gps = -0.5 * np.square(v_gps / C)
 
     grav_us = (grav_shift_gps - grav_shift_ground) * 86400.0 * 1e6
-    kin_us = (kin_shift_gps - kin_shift_ground) * 86400.0 * 1e6
+    kin_us = kin_shift_gps * 86400.0 * 1e6
     net_us = grav_us + kin_us
 
     print(f"   Gravitational blue-shift (altitude gain) : {grav_us:+.2f} us/day")
