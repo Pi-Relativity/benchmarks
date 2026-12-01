@@ -116,7 +116,7 @@ def run_gps_clock_benchmark():
 # ==============================================================================
 # 4. GENERATE 3-PANEL MAINSTREAM COMPARISON FIGURE
 # ==============================================================================
-def generate_mainstream_figure():
+def generate_mainstream_figure(grav_us, kin_us, net_us):
     fig, (ax1, ax2, ax3) = plt.subplots(1, 3, figsize=(15, 4.5), dpi=150)
     fig.patch.set_facecolor("#0B111E")
     for ax in (ax1, ax2, ax3):
@@ -135,15 +135,15 @@ def generate_mainstream_figure():
     ax1.set_ylabel("Deflection Angle (arcsec)", color="#CBD5E1")
     ax1.legend(loc="upper right", fontsize=8, facecolor="#0B111E", edgecolor="#334155", labelcolor="#F8FAFC")
 
-    # Panel B: GPS Relativistic Clock Components
+    # Panel B: GPS Relativistic Clock Components (Synced with WGS-84 Benchmark)
     labels = ["Gravity\nGain", "Velocity\nSlowing", "Net GPS\nOffset"]
-    values = [45.7, -7.1, 38.6]
+    values = [grav_us, kin_us, net_us]
     colors = ["#34D399", "#F87171", "#FBBF24"]
     bars = ax2.bar(labels, values, color=colors, width=0.5)
     ax2.axhline(0, color="#64748B", lw=1.0)
     for bar, val in zip(bars, values):
         y_pos = val + (1.8 if val >= 0 else -4.2)
-        ax2.text(bar.get_x() + bar.get_width() / 2, y_pos, f"{val:+.1f} us/d", ha="center", color="#F8FAFC", fontsize=8.5, fontweight="bold")
+        ax2.text(bar.get_x() + bar.get_width() / 2, y_pos, f"{val:+.2f} us/d", ha="center", color="#F8FAFC", fontsize=8.5, fontweight="bold")
     ax2.set_ylim(-14, 56)
     ax2.set_title("GPS Cursor Clock Budget (us/day)", color="#F8FAFC", fontsize=10.5, fontweight="bold")
     ax2.set_ylabel("Clock Drift (microseconds / day)", color="#CBD5E1")
@@ -151,7 +151,7 @@ def generate_mainstream_figure():
     # Panel C: Weak-Field Agreement vs. Strong-Field Singularity Avoidance
     r_over_rs = np.linspace(1.01, 6.0, 300)
     phi_gr = 1.0 / (2.0 * r_over_rs)
-    phi_pi = 0.5 * (1.0 - np.exp(-1.0 / r_over_rs))  # Saturating lattice strain bound <= 0.5
+    phi_pi = 0.5 * (1.0 - np.exp(-1.0 / r_over_rs))
     ax3.plot(r_over_rs, phi_gr, "--", color="#F87171", lw=1.8, label="Continuum Potential $R_s / (2r)$")
     ax3.plot(r_over_rs, phi_pi, color="#34D399", lw=2.2, label="Bounded Lattice Strain ($\\Phi \\leq 0.5$)")
     ax3.axhline(0.5, color="#FBBF24", ls=":", lw=1.4, label="Simplicial Saturation Cap ($0.5$)")
@@ -168,5 +168,6 @@ def generate_mainstream_figure():
 if __name__ == "__main__":
     run_perihelion_benchmarks()
     run_light_deflection_benchmark()
-    run_gps_clock_benchmark()
-    generate_mainstream_figure()
+    grav_us, kin_us, net_us = run_gps_clock_benchmark()
+    generate_mainstream_figure(grav_us, kin_us, net_us)
+
