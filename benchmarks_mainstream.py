@@ -90,13 +90,11 @@ def run_gps_clock_benchmark():
     print("3. GPS ATOMIC CLOCK RELATIVISTIC OFFSET BENCHMARK (WGS-84 Geoid)")
     print("-" * 76)
     r_gps = 2.6560e7          # GPS orbital radius (m)
-    r_equator = 6.378137e6    # WGS-84 Earth equatorial radius (m)
-    v_equator = 465.101       # Earth equatorial rotation speed (m/s)
+    w0_wgs84 = 62636851.7146  # Official WGS-84 sea-level geopotential (m^2/s^2)
     v_gps = np.sqrt(G * M_EARTH / r_gps)
     rs_earth = schwarzschild_radius(M_EARTH)
 
-    # Fractional cursor tick shifts relative to infinity (geopotential + kinematic)
-    w0_wgs84 = 62636851.7146  # WGS-84 rotating sea-level geopotential (m^2/s^2, includes J2 + rotation)
+    # Fractional cursor tick shifts relative to infinity
     grav_shift_ground = -w0_wgs84 / np.square(C)
     grav_shift_gps = -0.5 * rs_earth / r_gps
     kin_shift_gps = -0.5 * np.square(v_gps / C)
@@ -105,11 +103,15 @@ def run_gps_clock_benchmark():
     kin_us = kin_shift_gps * 86400.0 * 1e6
     net_us = grav_us + kin_us
 
+    # Standard GR weak-field post-Newtonian formula evaluated on identical WGS-84 inputs
+    gr_net_us = (((-G * M_EARTH / r_gps) - (-w0_wgs84)) / np.square(C) - 0.5 * np.square(v_gps / C)) * 86400.0 * 1e6
+
     print(f"   Gravitational blue-shift (altitude gain) : {grav_us:+.2f} us/day")
-    print(f"   Kinematic cursor slowing (net velocity)  : {kin_us:+.2f} us/day")
-    print(f"   Net GPS cursor clock advance             : {net_us:+.2f} us/day (WGS-84 GR: +38.64 us/day)")
+    print(f"   Kinematic cursor slowing (orbital speed) : {kin_us:+.2f} us/day")
+    print(f"   Net GPS cursor clock advance             : {net_us:+.2f} us/day (WGS-84 GR: {gr_net_us:+.2f} us/day)")
     print("=" * 76)
     return grav_us, kin_us, net_us
+
 
 # ==============================================================================
 # 4. GENERATE 3-PANEL MAINSTREAM COMPARISON FIGURE
