@@ -1,4 +1,4 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity/main/Pi_Relativity_Interactive_Lab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
 # Pi Relativity: Interactive Numerical Benchmarks & Lattice Simulations
 
