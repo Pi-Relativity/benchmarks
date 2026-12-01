@@ -1,0 +1,16 @@
+name: Verify Pi Relativity Benchmarks
+
+on: [push, pull_request]
+
+jobs:
+  run-benchmarks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install dependencies
+        run: pip install numpy matplotlib
+      - name: Run benchmark suite
+        run: python pi_relativity_sim.py
