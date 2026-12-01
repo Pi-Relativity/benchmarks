@@ -39,14 +39,14 @@ Running the script reproduces exact numerical tables from Papers IV–VI in your
 
 ## The Six-Part Treatise Series
 
-All six preprints are archived with open-access DOIs in the **[Pi Relativity Zenodo Community]([https://zenodo.org](https://zenodo.org/communities/pi-relativity/)):
+All six preprints are archived with open-access DOIs in the **[Pi Relativity Zenodo Community](https://zenodo.org/communities/pi-relativity):**
 
 1. **Paper I — Foundational Treatise:** *Pi Relativity: The Transcendental Arithmetic of the Cosmos* (`10.5281/zenodo.24122393`)
 2. **Paper II — Electrodynamics:** *The Electrodynamics of Pi Relativity: Chiral Phase Bifurcation and the Geometric Origin of Elementary Charge* (`10.5281/zenodo.24186349`)
 3. **Paper III — Magnetostatics:** *Magnetism and the Lorentz Force in Pi Relativity: Chiral Phase Circulation, Non-Thermal Residual Strain, and Transverse Cursor-Latency Torque* (`10.5281/zenodo.24407631`)
 4. **Paper IV — Discrete Geometry:** *The Discrete Geometry of Pi Relativity: Transcendental Remainder $\epsilon_0 = 2\pi - 6$, Hexagonal–Simplicial Closure, and Bounded Cursor Kinematics* (`10.5281/zenodo.24573357`)
 5. **Paper V — Three-Body Gravitation:** *The Gravitational Three-Body Problem in Pi Relativity: Singularity-Free Simplicial Refraction, Shared Volumetric Strain Ledgers, and Bounded Multi-Body Dynamics* (`10.5281/zenodo.24573547`)
-6. **Paper VI — Discrete Thermodynamics:** *The Discrete Thermodynamics of Pi Relativity: Countable Simplicial Microstates, Irreversible $\epsilon_0$ Dispersal, and Horizon Area-Law Entropy* (Available in the [Zenodo Community](https://zenodo.org))
+6. **Paper VI — Discrete Thermodynamics:** *The Discrete Thermodynamics of Pi Relativity: Countable Simplicial Microstates, Irreversible $\epsilon_0$ Dispersal, and Horizon Area-Law Entropy* (Available in the [Zenodo Community](https://zenodo.org/communities/pi-relativity)
 
 ---
 
