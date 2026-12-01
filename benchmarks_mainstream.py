@@ -87,25 +87,29 @@ def run_light_deflection_benchmark():
 # ==============================================================================
 def run_gps_clock_benchmark():
     print("=" * 76)
-    print("3. GPS ATOMIC CLOCK RELATIVISTIC OFFSET BENCHMARK")
+    print("3. GPS ATOMIC CLOCK RELATIVISTIC OFFSET BENCHMARK (WGS-84 Geoid)")
     print("-" * 76)
-    r_gps = 2.6560e7  # GPS orbital radius (m)
+    r_gps = 2.6560e7          # GPS orbital radius (m)
+    r_equator = 6.378137e6    # WGS-84 Earth equatorial radius (m)
+    v_equator = 465.101       # Earth equatorial rotation speed (m/s)
     v_gps = np.sqrt(G * M_EARTH / r_gps)
     rs_earth = schwarzschild_radius(M_EARTH)
 
-    # Fractional cursor tick shifts relative to infinity
-    grav_shift_ground = -0.5 * rs_earth / R_EARTH
+    # Fractional cursor tick shifts relative to infinity (geopotential + kinematic)
+    grav_shift_ground = -0.5 * rs_earth / r_equator
     grav_shift_gps = -0.5 * rs_earth / r_gps
-    kinematic_shift_gps = -0.5 * np.square(v_gps / C)
+    kin_shift_ground = -0.5 * np.square(v_equator / C)
+    kin_shift_gps = -0.5 * np.square(v_gps / C)
 
-    net_fractional = (grav_shift_gps - grav_shift_ground) + kinematic_shift_gps
-    microsec_per_day = net_fractional * 86400.0 * 1e6
+    grav_us = (grav_shift_gps - grav_shift_ground) * 86400.0 * 1e6
+    kin_us = (kin_shift_gps - kin_shift_ground) * 86400.0 * 1e6
+    net_us = grav_us + kin_us
 
-    print(f"   Gravitational blue-shift (altitude gain) : +{(grav_shift_gps - grav_shift_ground)*86400e6:.2f} us/day")
-    print(f"   Special-relativistic kinematic slowing   : {kinematic_shift_gps*86400e6:.2f} us/day")
-    print(f"   Net GPS cursor clock advance             : +{microsec_per_day:.2f} us/day (Standard: +38.6 us/day)")
+    print(f"   Gravitational blue-shift (altitude gain) : {grav_us:+.2f} us/day")
+    print(f"   Kinematic cursor slowing (net velocity)  : {kin_us:+.2f} us/day")
+    print(f"   Net GPS cursor clock advance             : {net_us:+.2f} us/day (WGS-84 GR: +38.64 us/day)")
     print("=" * 76)
-
+    return grav_us, kin_us, net_us
 
 # ==============================================================================
 # 4. GENERATE 3-PANEL MAINSTREAM COMPARISON FIGURE
