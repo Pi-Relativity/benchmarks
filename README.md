@@ -32,10 +32,14 @@ python benchmarks_mainstream.py
 python hex_perspective_3d.py
 ```
 
-Running the script reproduces exact numerical tables from Papers IV–VI in your terminal and generates a three-panel summary plot (`pi_relativity_benchmarks.png`):
-1. **Discrete Geometry (Paper IV):** Benchmarks the closed-form $\epsilon_0$-scaled elliptical perimeter ansatz against the exact complete elliptic integral $4E(e)$ across eccentricities $e \in [0, 0.99]$.
-2. **Singularity-Free Three-Body Gravitation (Paper V):** Simulates a simultaneous triple close encounter ($\beta_\infty = 0.10$, $r_1 = r_2 = 1.01\,R_s$, $r_3 = 2.00\,R_s$), contrasting Newtonian unphysical superluminal divergence ($v_{\mathrm{Newt}}/c = 1.578$) against *Pi Relativity*'s saturating shared strain potential ($\Phi_{\mathrm{shared}} = 0.499975 < \tfrac{1}{2}$, $v_{\mathrm{peak}}/c = 0.999976 < 1$).
-3. **Discrete Thermodynamics & Horizon Area Scaling (Paper VI):** Computes exact discrete equipartition and low-temperature freeze-out on an 8-cell ($k = 2$, $H_1 + H_2 = 8$) tetrahedral cluster, alongside centered-hexagonal horizon area scaling ($H_{k_s} = 3k_s(k_s-1)+1 \propto A/\ell_{\mathrm{origins}}^2$).
+1. **`pi_relativity_sim.py`:** Reproduces exact numerical tables from Papers IV–VI (elliptical perimeter ansatz, singularity-free three-body flyby, and 8-cell discrete equipartition).
+
+* **Discrete Geometry (Paper IV):** Benchmarks the closed-form $\epsilon_0$-scaled elliptical perimeter ansatz against the exact complete elliptic integral $4E(e)$ across eccentricities $e \in [0, 0.99]$.
+ * **Singularity-Free Three-Body Gravitation (Paper V):** Simulates a simultaneous triple close encounter ($\beta_\infty = 0.10$, $r_1 = r_2 = 1.01\,R_s$, $r_3 = 2.00\,R_s$), contrasting Newtonian unphysical superluminal divergence ($v_{\mathrm{Newt}}/c = 1.578$) against *Pi Relativity*'s saturating shared strain potential ($\Phi_{\mathrm{shared}} = 0.499975 < \tfrac{1}{2}$, $v_{\mathrm{peak}}/c = 0.999976 < 1$).
+  * **Discrete Thermodynamics & Horizon Area Scaling (Paper VI):** Computes exact discrete equipartition and low-temperature freeze-out on an 8-cell ($k = 2$, $H_1 + H_2 = 8$) tetrahedral cluster, alongside centered-hexagonal horizon area scaling ($H_{k_s} = 3k_s(k_s-1)+1 \propto A/\ell_{\mathrm{origins}}^2$).
+2. **`benchmarks_mainstream.py`:** Verifies weak-field equivalence against Mercury's perihelion precession (`42.98"/cy`), solar limb light deflection (`1.7505"`), and GPS relativistic clock offset (`+38.6 us/day`).
+3. **`hex_perspective_3d.py`:** Visualizes the `2 : sqrt(3)` isometric cube projection, outer `2*pi*R` Circle of Light, concentric shell tiers (`H_k`), and 3D tetrahedral (`N = 4`) buckling.
+
 
 ---
 
