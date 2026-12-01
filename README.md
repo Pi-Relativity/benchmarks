@@ -39,7 +39,7 @@ Running the script reproduces exact numerical tables from Papers IV–VI in your
 
 ## The Six-Part Treatise Series
 
-All six preprints are archived with open-access DOIs in the **[Pi Relativity Zenodo Community](https://zenodo.org)**:
+All six preprints are archived with open-access DOIs in the **[Pi Relativity Zenodo Community]([https://zenodo.org](https://zenodo.org/communities/pi-relativity/)):
 
 1. **Paper I — Foundational Treatise:** *Pi Relativity: The Transcendental Arithmetic of the Cosmos* (`10.5281/zenodo.24122393`)
 2. **Paper II — Electrodynamics:** *The Electrodynamics of Pi Relativity: Chiral Phase Bifurcation and the Geometric Origin of Elementary Charge* (`10.5281/zenodo.24186349`)
