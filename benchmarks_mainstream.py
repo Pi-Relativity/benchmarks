@@ -41,18 +41,18 @@ def perihelion_advance_arcsec_per_century(semi_major_m, eccentricity, period_day
 
 def run_perihelion_benchmarks():
     print("=" * 76)
-    print("1. PERIHELION PRECESSION BENCHMARK (Simplicial Refraction vs. GR)")
+    print("1. PERIHELION PRECESSION BENCHMARK (Weak-Field Simplicial Refraction vs. GR)")
     print("-" * 76)
     planets = [
-        ("Mercury", 5.7909e10, 0.205630, 87.969, 42.98),
-        ("Venus",   1.0821e11, 0.006772, 224.701, 8.62),
-        ("Earth",   1.4960e11, 0.016708, 365.256, 3.84),
+        ("Mercury", 5.7909e10, 0.205630, 87.969, 42.981),
+        ("Venus",   1.0821e11, 0.006772, 224.701, 8.625),
+        ("Earth",   1.4960e11, 0.016708, 365.256, 3.839),
     ]
     print(f"{'Body':<10} | {'a (10^9 m)':>11} | {'Eccentricity':>12} | {'Pi Rel (\"/cy)':>14} | {'GR Exact (\"/cy)':>15}")
     print("-" * 76)
     for name, a_m, ecc, period, gr_ref in planets:
         pred = perihelion_advance_arcsec_per_century(a_m, ecc, period)
-        print(f"{name:<10} | {a_m/1e9:11.3f} | {ecc:12.6f} | {pred:14.3f} | {gr_ref:15.2f}")
+        print(f"{name:<10} | {a_m/1e9:11.3f} | {ecc:12.6f} | {pred:14.3f} | {gr_ref:15.3f}")
     print()
 
 
