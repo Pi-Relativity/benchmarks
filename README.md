@@ -1,12 +1,8 @@
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
-
 # Pi Relativity: Interactive Numerical Benchmarks & Lattice Simulations
 
-[!10.5281/zenodo.24658119 (https://zenodo.org)](https://doi.org)
-[![Zenodo Community](https://shields.io)](https://zenodo.org)
-[![License: MIT](https://shields.io)](LICENSE)
-[![Python 3.9+](https://shields.io)](https://python.org)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
+**Treatise Archive:** [Zenodo Community](https://zenodo.org/communities/pi-relativity)· **License:** [MIT](LICENSE) · **Python:** 3.9+
 
 Companion simulation suite and numerical benchmark code for the six-part ***Pi Relativity*** treatise series by **James E. McClure** (Independent Researcher, London, United Kingdom).
 
