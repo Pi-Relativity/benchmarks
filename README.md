@@ -28,6 +28,8 @@ pip install numpy matplotlib
 ### 2. Run the Benchmark Suite
 ```bash
 python pi_relativity_sim.py
+python benchmarks_mainstream.py
+python hex_perspective_3d.py
 ```
 
 Running the script reproduces exact numerical tables from Papers IV–VI in your terminal and generates a three-panel summary plot (`pi_relativity_benchmarks.png`):
