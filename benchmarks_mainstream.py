@@ -109,6 +109,8 @@ def run_gps_clock_benchmark():
     print(f"   Gravitational blue-shift (altitude gain) : {grav_us:+.2f} us/day")
     print(f"   Kinematic cursor slowing (orbital speed) : {kin_us:+.2f} us/day")
     print(f"   Net GPS cursor clock advance             : {net_us:+.2f} us/day (WGS-84 GR: {gr_net_us:+.2f} us/day)")
+    print(f"   Net GPS cursor clock advance             : {net_us:+.2f} us/day (WGS-84 GR: {gr_net_us:+.2f} us/day)")
+
     print("=" * 76)
     return grav_us, kin_us, net_us
 
