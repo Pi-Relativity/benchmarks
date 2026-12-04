@@ -1,6 +1,6 @@
 # Pi Relativity: The Transcendental Arithmetic of the Cosmos (`v1.2.0`)
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/pi-relativity/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/benchmarks/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
 
 **Treatise Archive:** [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity)· **License:** [MIT](LICENSE) · **Python:** 3.9+
@@ -60,7 +60,7 @@ Click the **Open In Colab** badge at the top of this page and run **Labs 1–5**
 ### Option 2: Run Locally
 ```bash
 git clone https://github.com
-cd pi-relativity
+cd benchmarks
 pip install numpy matplotlib ipywidgets
 python cosmology_benchmarks.py
 ```
