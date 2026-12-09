@@ -1,24 +1,51 @@
-# Pi Relativity: The Transcendental Arithmetic of the Cosmos (`v1.2.0`)
+# Pi Relativity Simulation Suite
+Discrete Classical, Cosmological, and Quantum Ledger Labs (v1.3.0)
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/benchmarks/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
 
 **Treatise Archive:** [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity)· **License:** [MIT](LICENSE) · **Python:** 3.9+
 
-**Author:** James E. McClure (London, United Kingdom)  
+---
+Official computational verification suite accompanying the **Pi Relativity Research Series (Papers I–VIII)** by James E. McClure. All simulations derive physical observables directly from rigid $N=4$ tetrahedral ledger geometry, an irreducible angular closure residual $\varepsilon_0$, and finite discrete microstate counting—without assuming smooth spacetime manifolds or continuous Hilbert spaces as primary axioms.
 
 ---
 
-## Overview
+## Overview of Interactive Labs (`Labs 1–6`)
 
-*Pi Relativity* is a seven-paper theoretical physics treatise and open-source numerical benchmark suite deriving relativistic kinematics, quantized electromagnetism, three-dimensional spatial geometry, singularity-free multi-body gravitation, discrete statistical thermodynamics, and observational cosmology from a single geometric invariant: the irreducible circumferential closure remainder
-
-$$\epsilon_0 = 2\pi - 6 \approx 0.283185307179586$$
-
-on a discrete hexagonal-simplicial lattice with constant fundamental separation $\ell_{\mathrm{origins}} > 0$, synchronous ledger clock tick $\Delta t_{\mathrm{origins}} > 0$, and invariant cursor speed $c \equiv \ell_{\mathrm{origins}} / \Delta t_{\mathrm{origins}}$.
+| Lab | Companion Paper(s) | Core Physics & Discrete Ledger Verification |
+| :--- | :--- | :--- |
+| **Lab 1** | Papers I–II | **Angular Closure & Irreducible Phase Residual ($\varepsilon_0$):** Discrete polygonal-to-circular closure discrepancy and tetrahedral bond geometry. |
+| **Lab 2** | Papers II–III | **Discrete Kinematics & Relativistic Interval:** Step-by-step light-cone propagation ($c = \Delta x / \Delta t$) and Lorentz factor emergence from ledger ticks. |
+| **Lab 3** | Paper IV | **Residual Strain & Classical Force Laws:** Inverse-square radial strain dilution across concentric close-packed ledger shells. |
+| **Lab 4** | Papers V–VI | **Finite Microstate Thermodynamics & Horizon Scaling:** Discrete equipartition on an 8-cell ($k=2$) cluster and centered-hexagonal horizon area scaling ($H_k = 3k(k-1)+1$). |
+| **Lab 5** | Paper VII | **Discrete Cosmology Explorer:** 3D close-packed shell cloning ($H_k = 10k^2 + 2$), Type Ia supernova Hubble-diagram area dilution $(1+z)^{-2}$, and outer-shell galactic rotation curves. |
+| **Lab 6** | Paper VIII | **Chiral Knot Statistics, Spin-$\frac{1}{2}$, & Discrete Dirac Walk:** $4\pi$ ($720^\circ$) spinor return, plaquette exchange antisymmetry ($e^{i\pi} = -1$), Fermi–Dirac vs. Bose–Einstein microstate enumeration ($\lvert\Phi_{\mathrm{cell}}\rvert \le \varepsilon_0/2$), and unitary $(1+1)\mathrm{D}$ Dirac wavepacket evolution. |
 
 ---
 
+## Key Numerical Benchmarks Verified in Lab 6 (Paper VIII)
+
+Running **Lab 6** reproduces Table 2 of Paper VIII in under one second using exact combinatorial enumeration (`math.comb`) and 64-bit unitary matrix evolution:
+
+* **Spinor Double-Cover Return:** $\mathrm{Re}\langle \Psi(0) | \Psi(2\pi) \rangle = -1.000000$ at $360^\circ$; full restoration $+1.000000$ at $720^\circ$ ($4\pi$).
+* **Plaquette Exchange Phase:** $e^{i\pi} = -1.000000$ across a 6-edge hexagonal ledger swap.
+* **Fermi–Dirac Ground Occupancy ($\beta(E_0-\mu)=0.5$, $g=12$):** Exact enumeration yields `0.377541` (analytic: `0.377541`).
+* **Bose–Einstein Ground Occupancy ($\beta(E_0-\mu)=0.5$, $g=12$, $N_{\max}=120$):** Exact enumeration yields `1.541494` (analytic: `1.541494`).
+* **Discrete Dirac Walk Unitarity ($N_t = 500$ ticks, $\theta_m = 0.05$):** Probability norm drift $< 2.2 \times 10^{-16}$ (IEEE 754 machine epsilon), with strict light-cone confinement ($|x| \le ct$) and Zitterbewegung chirality oscillations.
+
+---
+
+## Quick Start
+
+1. **Run in Google Colab (Recommended):** Click the **Open In Colab** badge above and select **Runtime → Run all** to execute Labs 1–6 and generate all publication figures.
+2. **Run Locally:**
+   ```bash
+   git clone https://github.com
+   cd YOUR_REPO
+   pip install numpy matplotlib scipy jupyter
+   jupyter notebook Pi_Relativity_Labs_1_to_6.ipynb
+   
 ## Complete Seven-Paper Treatise Reading Order
 
 All seven papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
@@ -32,38 +59,7 @@ All seven papers are published open-access in the [Zenodo Pi Relativity Communit
 | **Paper V** | *The Gravitational Three-Body Problem in Pi Relativity* | Singularity-Free Simplicial Refraction, Shared Volumetric Strain Ledgers, and Bounded Multi-Body Dynamics | [DOI: 10.5281/zenodo.24573546](https://doi.org/10.5281/zenodo.24573546) |
 | **Paper VI** | *The Discrete Thermodynamics of Pi Relativity* | Countable Simplicial Microstates, Irreversible ε₀ Dispersal, and Horizon Area-Law Entropy | [DOI: 10.5281/zenodo.24632587](https://doi.org/10.5281/zenodo.24632587) |
 | **Paper VII** | *The Discrete Cosmology of Pi Relativity* | 3D $(x,y,z)$ whole-perimeter shell cloning ($1+z = k_{\mathrm{obs}}/k_{\mathrm{emit}}$), Type Ia supernova $\mu_{\Pi}(z)$ without dark energy, Hubble tension ($+8.1\%$), CMB sound horizon ($\ell_1 \approx 220$), and flat galaxy rotation curves ($a_0 = cH_0\epsilon_0/2\pi$) |[DOI: 10.5281/zenodo.24805474](https://doi.org/10.5281/zenodo.24805474) |
-
----
-
-## Repository Contents (`v1.2.0`)
-
-* **`Pi_Relativity_Interactive_Labs.ipynb`** — Interactive Google Colab / Jupyter notebook featuring five dark-themed visual labs with live parameter sliders:
-  * **Lab 1:** Invariant Cursor Budget & Relativistic Time Dilation
-  * **Lab 2:** Discrete Elliptical Orbits & Closed-Form $\epsilon_0$ Perimeter Ansatz
-  * **Lab 3:** Singularity-Free Multi-Body Gravitation & $\Phi_{\mathrm{shared}} \le 1/2$ Horizon Saturation
-  * **Lab 4:** Centered-Hexagonal Shell Entropy ($H_k = 3k(k-1)+1$) & Arrow of Time
-  * **Lab 5 (`NEW in v1.2.0`):** Discrete Cosmology Explorer — 3D $(x,y,z)$ Simplicial Shell Cloning, Type Ia Supernova Distance Modulus $\mu_{\Pi}(z)$ vs. $\Lambda$CDM, and Spiral Galaxy Rotation Curves Without Dark Matter
-* **`cosmology_benchmarks.py` (`NEW in v1.2.0`)** — Standalone numerical verification script reproducing all analytical limits and Tables 1–2 from *Paper VII*:
-  * 3D cuboctahedral shell counts $S_{3\mathrm{D}}(k) = 10(k-1)^2 + 2$ vs. 2D centered-hexagonal projections $H_k = 3k(k-1)+1$
-  * Local supervoid Hubble tension ratio ($H_{0,\mathrm{local}}/H_{0,\mathrm{CMB}} \approx 1.081$)
-  * Type Ia supernova luminosity distance $d_{L,\Pi}(z)$ and distance modulus $\mu_{\Pi}(z)$ matching flat $\Lambda$CDM within $|\Delta\mu| \le 0.04\,\mathrm{mag}$ across $z \in [0.01, 1.50]$
-  * Exponential spiral galaxy rotation curve ($M_b = 5.0 \times 10^{10}\,M_\odot$, $R_d = 3.0\,\mathrm{kpc}$) locking onto the baryonic Tully–Fisher plateau $v_{\mathrm{flat}} = (G M_b a_0)^{1/4} \approx 151.3\,\mathrm{km/s}$ at $a_0 = cH_0(\epsilon_0/2\pi) \approx 1.03 \times 10^{-10}\,\mathrm{m\,s^{-2}}$
-* **Core Benchmark Scripts (`v1.0.0–v1.1.0`)** — Numerical verification scripts for Papers I–VI (relativistic kinematics, elliptical orbital perimeters, three-body flyby stability, GPS relativistic offsets, and discrete horizon combinatorics).
-
----
-
-## Quickstart
-
-### Option 1: Run Interactively in Google Colab (Zero Setup)
-Click the **Open In Colab** badge at the top of this page and run **Labs 1–5** directly in your browser.
-
-### Option 2: Run Locally
-```bash
-git clone https://github.com
-cd benchmarks
-pip install numpy matplotlib ipywidgets
-python cosmology_benchmarks.py
-```
+| **Paper VIII** | *The Discrete Origin of the Pauli Principle in Pi Relativity: Chiral Knot Statistics and Spin-1/2 Emergence* | Derives $4\pi$ ($720^\circ$) spinor return, plaquette exchange antisymmetry ($e^{i\pi} = -1$), Pauli exclusion ($\lvert\Phi_{\mathrm{cell}}\rvert \le \varepsilon_0/2$), Fermi–Dirac vs. Bose–Einstein statistics, and the discrete unitary Dirac walk from binary chiral defects ($\pm\varepsilon_0/2$) on $N=4$ tetrahedral cells. |[DOI 10.5281/zenodo.24993214](https://doi.org/10.5281/zenodo.24993214) |
 
 ---
 
