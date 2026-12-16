@@ -1,5 +1,5 @@
-# Pi Relativity Simulation Suite
-Light as a Zero-Chirality Tick Ripple & Discrete Electrodynamics (v1.5.0)
+# Pi Relativity Simulation Suite (1.6.0)
+Numerical verification labs and benchmark figures accompanying the **Pi Relativity Research Series** by **James E. McClure** 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/benchmarks/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
 
@@ -7,21 +7,26 @@ Light as a Zero-Chirality Tick Ripple & Discrete Electrodynamics (v1.5.0)
 **Treatise Archive:** [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity)· **License:** [MIT](LICENSE) · **Python:** 3.9+
 
 ---
-Official computational verification suite accompanying the **Pi Relativity Research Series (Papers I–X)** by James E. McClure. All simulations derive physical observables directly from rigid $N=4$ tetrahedral ledger geometry, an irreducible angular closure residual $\varepsilon_0$, and finite discrete microstate counting—without assuming smooth spacetime manifolds or continuous Hilbert spaces as primary axioms.
+
+## Overview
+
+The Pi Relativity framework derives relativistic kinematics, discrete electrodynamics, black-hole horizon entropy ($H_k = 10k^2 + 2$), spin-$1/2$ double-cover periodicity ($4\pi$), atomic sub-shell capacities ($C(n) = 2n^2$), zero-chirality light ripples ($\chi = 0$, $\Delta\tau = 0$), and screened polyhedral confinement ($0 < s \le 1$) from a discrete $N = 4$ tetrahedral–cuboctahedral cellular ledger.
 
 ---
 
-## Key Numerical Benchmarks Verified in Lab 8 (Paper X)
+## Key Numerical Benchmarks Verified in Lab 9 (Paper XI)
 
-Running **Lab 8** executes the four primary numerical benchmarks establishing light as a zero-chirality tick ripple ( 𝜒=0 ) on the close-packed  𝑁=4  tetrahedral–cuboctahedral vacuum ledger:
-  * **Invariance of $c$ & Null Proper Time ($\Delta\tau = 0$):** Proves that pairing opposite half-turn chiral defects ($+\varepsilon_0/2$ and $-\varepsilon_0/2$) yields $\chi = 0$ and zero internal pocket-flip drag ($\theta_m = 0$), locking propagation at $v = 1.000000\,c$ without synchronization latency.
-  * **Spin-$1/2$ Seam Fusion & Quantum Indistinguishability:** Shows how $e^{+i\pi}\cdot e^{-i\pi} = (-1)(-1) = +1$ fuses two $4\pi$ spin-$1/2$ half-twists into a $2\pi$-periodic spin-$1$ boson, while memoryless arrival-only ledger updates generate quantum indistinguishability.
-  * **Transverse Vacuum / Longitudinal Shell Duality:** Proves that vacuum seam cancellation ($\nabla_{\mathrm{disc}}\cdot\mathbf{E} = 0$) forbids longitudinal photon modes in free space, whereas trapping a ripple inside a screened cuboctahedral shell ($s > 0$) restores the third massive polarization.
-  * **Second-Order Discrete Maxwell Equations & Earned Uncertainty Floor:** Recovers Maxwell's curl and Poynting transport laws to $\mathcal{O}(\Delta x^2, \Delta t^2)$ with exact $\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$ ($0.00 \times 10^0$), Malus's law to $4.44 \times 10^{-16}$, Laplace Gaussian minimum uncertainty $\Delta x\,\Delta k = 0.500000$ ($\Delta x\,\Delta p \ge \hbar/2 = h/(4\pi)$), and frustration-free integer cuboctahedral eigenvalues $\{0, 2, 4, 6\}$.
+Running **Lab 9**  numerically verifies how partial and full radial screening ($0 \le s \le 1$) confines zero-chirality tick ripples ($\chi = 0$) inside closed polyhedral cages on the discrete $N = 4$ ledger:
+
+* **Experiment A — Polyhedral Screening Spectra ($0 \le s \le 1$):** Contrasts the $12$-vertex cuboctahedron ($\lambda_L \in \{0, 2, 4, 6\}$) against the $20$-vertex regular dodecahedron ($\lambda_L \in \{0, 3-\sqrt{5}, 2, 3, 5, 3+\sqrt{5}\}$), showing how pentagonal symmetry locks frequencies into an irrational golden-ratio split ($\omega_+/\omega_- = \phi^2 = 2.618034$ at $s=0$) until horizon collapse ($\omega \to 2.000000$ at $s=1$).
+* **Experiment B — Quasi-Periodic Golden Beating vs. Rational Standing Waves:** Demonstrates incommensurable phase beating on a partially screened dodecahedron ($s = 0.50$) versus periodic standing waves on a cuboctahedron.
+* **Experiment C — Refractive Slowdown & Negative Effective Mass ($m_{\mathrm{eff}} < 0$):** Maps radial screening $s$ to macroscopic refractive indices ($n_{\mathrm{eff}} = c/v_g$ rising from $1.723$ to $55.426$) and tracks band-curvature inversion ($m_{\mathrm{eff}}^{-1} = \partial^2\omega/\partial k^2 < 0$) near the Brillouin zone edge ($k \to \pi/\Delta x$).
+* **Experiment D — The $5 : 1$ Cuboctahedral Cosmic Matter Partition:** Evaluates $H_n = 10n^2 + 2 = C(n) + 5\,C(n) + 2$ across shells $n = 1 \dots 6$, recovering the scale-invariant $5.00 : 1$ sterile-to-baryonic matter ratio.
+* **Experiment E — Bragg-Elongated Shell Dispersion:** Models axial bond alternation ($t_\parallel < t_\perp$), splitting acoustic ($\omega_-$) and optical ($\omega_+$) branches and inverting $m_{\mathrm{eff}}^{-1}$ from $+0.8177$ at $k = 0$ to $-0.1552$ at $k = \pm\pi/a$.
 
 ---
 
-## Overview of Interactive Labs (`Labs 1–8`)
+## Overview of Interactive Labs (`Labs 1–9`)
 
 | Lab | Companion Paper(s) | Core Physics & Discrete Ledger Verification |
 | :--- | :--- | :--- |
@@ -33,22 +38,24 @@ Running **Lab 8** executes the four primary numerical benchmarks establishing li
 | **Lab 6** | Paper VIII | **Chiral Knot Statistics, Spin-$\frac{1}{2}$, & Discrete Dirac Walk:** $4\pi$ ($720^\circ$) spinor return, plaquette exchange antisymmetry ($e^{i\pi} = -1$), Fermi–Dirac vs. Bose–Einstein microstate enumeration ($\lvert\Phi_{\mathrm{cell}}\rvert \le \varepsilon_0/2$), and unitary $(1+1)\mathrm{D}$ Dirac wavepacket evolution. |
 | **Lab 7** | Paper IX | **Atomic Shell Structure ($2n^2$) & Chiral Entanglement:** Enumerates Periodic Table shells ($2, 8, 18, 32, 50$) and $+4$ sub-shell increments ($4l+2$), verifies the cuboctahedral sector identity $H_n = 5C(n) + 2$, solves discrete radial strain eigenvalues, and simulates $100{,}000$ entangled singlet pairs ($\chi_A + \chi_B = 0$, CHSH $S = 2\sqrt{2} \approx 2.828$). |
 | **Lab 8** | Paper X | **Zero-Chirality Tick Ripples, Discrete Maxwell & Uncertainty Floor:** Verifies source-independent propagation ($v = 1.000000\,c$, $\Delta\tau = 0$), Malus's law ($\max|\Delta I| = 4.44\times 10^{-16}$), second-order staggered Maxwell wave packets ($\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$), Laplace Gaussian minimum uncertainty ($\Delta x\,\Delta k = 0.500000 \leftrightarrow \hbar/2$), and polyhedral standing-wave spectra ($\{0,2,4,6\}$ cuboctahedral eigenvalues). |
+| **Lab 9** | Paper XI | **Polyhedral Screening Shells, Negative Effective Mass & $5:1$ Matter Partition:** Contrasts cuboctahedral ($\{0,2,4,6\}$) vs. dodecahedral ($3\pm\sqrt{5}$, $\omega_+/\omega_- = \phi^2 = 2.618034$) partial screening ($0 \le s \le 1$), maps refractive slowdown ($n_{\mathrm{eff}} = 1.723 \to 55.426$), verifies Brillouin zone-edge negative effective mass ($m_{\mathrm{eff}} < 0$), models Bragg-elongated dispersion ($m_{\mathrm{eff}}^{-1}: +0.8177 \to -0.1552$), confirms horizon trapping ($s \to 1 \implies v_g \to 0$), and verifies the $5:1$ cosmic sector split ($H_n = 5\,C(n) + 2$). |
 
 ---
 
 ## Quick Start
 
-1. **Run in Google Colab (Recommended):** Click the **Open In Colab** badge above and select **Runtime → Run all** to execute Labs 1–8 and generate all publication figures.
+1. **Run in Google Colab (Recommended):** Click the **Open In Colab** badge above and select **Runtime → Run all** to execute Labs 1–9 and generate all publication figures.
 2. **Run Locally:**
    ```bash
    git clone https://github.com
    cd benchmarks
    pip install numpy matplotlib scipy jupyter
    jupyter notebook Pi_Relativity_Interactive_Lab.ipynb
-   
-## Complete Seven-Paper Treatise Reading Order
 
-All seven papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
+   
+## Complete Eleven-Paper Treatise Reading Order
+
+All Eleven papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
 
 | Paper | Title | Core Derivations & Benchmarks | Zenodo Archive |
 | :--- | :--- | :--- | :--- |
@@ -61,7 +68,8 @@ All seven papers are published open-access in the [Zenodo Pi Relativity Communit
 | **Paper VII** | *The Discrete Cosmology of Pi Relativity* | 3D $(x,y,z)$ whole-perimeter shell cloning ($1+z = k_{\mathrm{obs}}/k_{\mathrm{emit}}$), Type Ia supernova $\mu_{\Pi}(z)$ without dark energy, Hubble tension ($+8.1\%$), CMB sound horizon ($\ell_1 \approx 220$), and flat galaxy rotation curves ($a_0 = cH_0\epsilon_0/2\pi$) |[DOI: 10.5281/zenodo.24805474](https://doi.org/10.5281/zenodo.24805474) |
 | **Paper VIII** | *The Discrete Origin of the Pauli Principle in Pi Relativity: Chiral Knot Statistics and Spin-1/2 Emergence* | Derives $4\pi$ ($720^\circ$) spinor return, plaquette exchange antisymmetry ($e^{i\pi} = -1$), Pauli exclusion ($\lvert\Phi_{\mathrm{cell}}\rvert \le \varepsilon_0/2$), Fermi–Dirac vs. Bose–Einstein statistics, and the discrete unitary Dirac walk from binary chiral defects ($\pm\varepsilon_0/2$) on $N=4$ tetrahedral cells. |[DOI: 10.5281/zenodo.24993214](https://doi.org/10.5281/zenodo.24993214) |
 | **Paper IX** | *Atomic Shell Structure and Chiral Entanglement in Pi Relativity: Discrete Origin of the Periodic Table and Bell Correlations* | Derives $2n^2$ Periodic Table shells, $+4$ sub-shell steps ($4l+2$), $H_n = 5C(n)+2$ cuboctahedral sector partitioning, $Z_{\mathrm{eff}}$ strain screening, and CHSH Bell violations ($S = 2\sqrt{2}$) from $\chi_A + \chi_B = 0$ conservation without superluminal signaling. | [DOI: 10.5281/zenodo.25077071](https://doi.org/10.5281/zenodo.25077071)|
-| **Paper X** | *Light as a Zero-Chirality Tick Ripple in Pi Relativity: Discrete Electrodynamics, Null Proper Time, and the Double-Cover Uncertainty Floor* | Derives $c = \Delta x / \Delta t$ invariance and null proper time ($\Delta\tau = 0$) from $\chi = 0$ seam fusion ($e^{+i\pi}\cdot e^{-i\pi} = +1$), arrival-only quantum indistinguishability, transverse vacuum vs.\ longitudinal shell polarization duality, second-order discrete Maxwell Poynting flux ($\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$), and the two-stage uncertainty bound $\Delta x\,\Delta p \ge \hbar/2 = h/(4\pi)$. | [DOI: 10.5281/zenodo.25168157](https://doi.org/10.5281/zenodo.25077071) |
+| **Paper X** | *Light as a Zero-Chirality Tick Ripple in Pi Relativity: Discrete Electrodynamics, Null Proper Time, and the Double-Cover Uncertainty Floor* | Derives $c = \Delta x / \Delta t$ invariance and null proper time ($\Delta\tau = 0$) from $\chi = 0$ seam fusion ($e^{+i\pi}\cdot e^{-i\pi} = +1$), arrival-only quantum indistinguishability, transverse vacuum vs.\ longitudinal shell polarization duality, second-order discrete Maxwell Poynting flux ($\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$), and the two-stage uncertainty bound $\Delta x\,\Delta p \ge \hbar/2 = h/(4\pi)$. | [DOI: 10.5281/zenodo.25168157](https://doi.org/10.5281/zenodo.25168157) |
+| **Paper XI** | *Polyhedral Screening Shells in Pi Relativity: Cuboctahedral Confinement, Refractive Media, Negative Effective Mass, Horizon Trapping, and the 5 : 1 Cosmic Matter Partition* | Derives microscopic shell screening ($s \in [0,1]$) and reversible seam absorption ($\Delta\chi=0$), proves pentagonal dodecahedral modes ($3\pm\sqrt{5}$) fail standing-wave closure until $s=1$, distinguishes linear ledger ticks from quadratic round-trip observables ($\omega^2, n^2, \psi ^2$), derives causal refractive slowdown ($n_{\mathrm{eff}} > 1$), bounded negative effective mass ($m_{\mathrm{eff}} < 0$), anisotropic inertia ($m_{\mathrm{eff},\parallel} \neq m_{\mathrm{eff},\perp}$), constant-tick horizon trapping ($v_g \to 0$), and the $5.00:1$ cosmic matter split ($H_n = 5\,C(n)+2$). | [DOI: 10.5281/zenodo.25277180](https://doi.org/10.5281/zenodo.25277180) | 
 
 ---
 
@@ -72,7 +80,7 @@ If you reference the *Pi Relativity* treatise or software suite, please cite:
 ```bibtex
 @misc{mcclure2026pirelativity,
   author       = {McClure, James E.},
-  title        = {Pi Relativity: The Transcendental Arithmetic of the Cosmos (Papers I--X \& Interactive Benchmark Suite v1.5.0)},
+  title        = {Pi Relativity: The Transcendental Arithmetic of the Cosmos (Papers I--XI & Interactive Benchmark Suite v1.6.0)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24658117},
