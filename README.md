@@ -1,4 +1,4 @@
-# Pi Relativity Simulation Suite (1.6.0)
+# Pi Relativity Simulation Suite (1.7.0)
 Numerical verification labs and benchmark figures accompanying the **Pi Relativity Research Series** by **James E. McClure** 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/benchmarks/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
@@ -14,15 +14,18 @@ The Pi Relativity framework derives relativistic kinematics, discrete electrodyn
 
 ---
 
-## Key Numerical Benchmarks Verified in Lab 9 (Paper XI)
+### Key Numerical Benchmarks Verified in Lab 10 (Paper XII)
 
-Running **Lab 9**  numerically verifies how partial and full radial screening ($0 \le s \le 1$) confines zero-chirality tick ripples ($\chi = 0$) inside closed polyhedral cages on the discrete $N = 4$ ledger:
-
-* **Experiment A — Polyhedral Screening Spectra ($0 \le s \le 1$):** Contrasts the $12$-vertex cuboctahedron ($\lambda_L \in \{0, 2, 4, 6\}$) against the $20$-vertex regular dodecahedron ($\lambda_L \in \{0, 3-\sqrt{5}, 2, 3, 5, 3+\sqrt{5}\}$), showing how pentagonal symmetry locks frequencies into an irrational golden-ratio split ($\omega_+/\omega_- = \phi^2 = 2.618034$ at $s=0$) until horizon collapse ($\omega \to 2.000000$ at $s=1$).
-* **Experiment B — Quasi-Periodic Golden Beating vs. Rational Standing Waves:** Demonstrates incommensurable phase beating on a partially screened dodecahedron ($s = 0.50$) versus periodic standing waves on a cuboctahedron.
-* **Experiment C — Refractive Slowdown & Negative Effective Mass ($m_{\mathrm{eff}} < 0$):** Maps radial screening $s$ to macroscopic refractive indices ($n_{\mathrm{eff}} = c/v_g$ rising from $1.723$ to $55.426$) and tracks band-curvature inversion ($m_{\mathrm{eff}}^{-1} = \partial^2\omega/\partial k^2 < 0$) near the Brillouin zone edge ($k \to \pi/\Delta x$).
-* **Experiment D — The $5 : 1$ Cuboctahedral Cosmic Matter Partition:** Evaluates $H_n = 10n^2 + 2 = C(n) + 5\,C(n) + 2$ across shells $n = 1 \dots 6$, recovering the scale-invariant $5.00 : 1$ sterile-to-baryonic matter ratio.
-* **Experiment E — Bragg-Elongated Shell Dispersion:** Models axial bond alternation ($t_\parallel < t_\perp$), splitting acoustic ($\omega_-$) and optical ($\omega_+$) branches and inverting $m_{\mathrm{eff}}^{-1}$ from $+0.8177$ at $k = 0$ to $-0.1552$ at $k = \pm\pi/a$.
+* **Discrete-to-Continuum Elliptic Perimeter Overshoot ($5.00:1 \to 5.361:1$):**
+  * Extends Lab 2's discrete ledger step overshoot ($\Delta P / P_{\mathrm{cont}} = \alpha_{\mathrm{disc}}\,e^4$, calibrated at $e = 0.980 \implies +7.579\%$) to anisotropic $4:1$ Zel'dovich tidal filaments ($e \in [0.95, 0.98]$), shifting the bare $5.000:1$ cuboctahedral matter ratio across **$5.335\text{--}5.379:1$** and hitting Planck's observed $\Omega_c / \Omega_b = \mathbf{5.361:1}$ ($+7.217\%$ overshoot) at **$e = 0.968$**.
+* **Boltzmann-Suppressed Low-$n$ Primordial Shell Freeze-Out ($5 + n^{-2}$):**
+  * Evaluates $(5\,C(n) + 2)/C(n) = 5 + n^{-2}$ across early-universe shells ($n=1 \implies 6.000:1$, $n=2 \implies 5.250:1$, $n=3 \implies 5.111:1$), demonstrating that a primordial freeze-out weighted across $10\text{--}25\%$ $n=1$ occupancy spans **$5.325\text{--}5.438:1$** and matches Planck's **$\mathbf{5.360:1}$** at $14.7\%\,n_1 + 85.3\%\,n_2$.
+* **Pre-Recombination Plasma Screening & The Hubble Tension ($H_0$):**
+  * Models acoustic sound-horizon contraction $r_s(s_{\mathrm{CMB}})/r_{s,0} = (1 - s_{\mathrm{CMB}})/\sqrt{1 + \kappa_b\,s_{\mathrm{CMB}}}$ ($\kappa_b = 8.5$), showing that mild primordial screening ($s_{\mathrm{CMB}} \in [1.30\%, 1.90\%]$, centered at **$1.61\%$**) contracts the sound horizon by **$7.72\%$** ($r_s/r_{s,0} = 0.9228$) and reconciles early-universe Planck CMB inference ($67.40\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$) with local distance-ladder measurements (**$73.04\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$**, band $71.88\text{--}74.22$).
+* **Zone-Edge Bragg Damping & The $S_8$ Clustering Tension:**
+  * Applies Brillouin zone-edge group-velocity damping ($P_{\Pi}(k) = P_{\Lambda\mathrm{CDM}}(k)\,\cos^2(\min[\pi/2, k/k_{\mathrm{Bragg}}])$ across $k_{\mathrm{Bragg}} \in [0.38, 0.48]\ h\,\mathrm{Mpc}^{-1}$) to sterile $5\,C(n)$ dark-matter halos, suppressing late-time clustering from $S_8 = 0.832$ down to **$0.728\text{--}0.768$** (**$\mathbf{0.743}$** at $k_{\mathrm{Bragg}} = 0.42\ h\,\mathrm{Mpc}^{-1}$), matching KiDS-1000 and DES Y3 weak-lensing surveys.
+* **LISA (2035) Test-Mass Multipole Isotropy:**
+  * Evaluates normalized off-axis capacitive fringing modulation across a full $2\pi$ azimuthal sweep, confirming a **$17.00\%$** peak-to-peak $\cos 4\theta$ orientation ripple for a cubic test mass ($8\text{v}$), **$4.40\%$** ($\cos 6\theta$) for an arm-aligned tetrahedral test mass ($4\text{v}$), and **$0.00\%$** (exact isotropy) for a $12$-vertex cuboctahedral test mass aligned with the $N=4$ vacuum ledger.
 
 ---
 
@@ -39,6 +42,7 @@ Running **Lab 9**  numerically verifies how partial and full radial screening ($
 | **Lab 7** | Paper IX | **Atomic Shell Structure ($2n^2$) & Chiral Entanglement:** Enumerates Periodic Table shells ($2, 8, 18, 32, 50$) and $+4$ sub-shell increments ($4l+2$), verifies the cuboctahedral sector identity $H_n = 5C(n) + 2$, solves discrete radial strain eigenvalues, and simulates $100{,}000$ entangled singlet pairs ($\chi_A + \chi_B = 0$, CHSH $S = 2\sqrt{2} \approx 2.828$). |
 | **Lab 8** | Paper X | **Zero-Chirality Tick Ripples, Discrete Maxwell & Uncertainty Floor:** Verifies source-independent propagation ($v = 1.000000\,c$, $\Delta\tau = 0$), Malus's law ($\max|\Delta I| = 4.44\times 10^{-16}$), second-order staggered Maxwell wave packets ($\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$), Laplace Gaussian minimum uncertainty ($\Delta x\,\Delta k = 0.500000 \leftrightarrow \hbar/2$), and polyhedral standing-wave spectra ($\{0,2,4,6\}$ cuboctahedral eigenvalues). |
 | **Lab 9** | Paper XI | **Polyhedral Screening Shells, Negative Effective Mass & $5:1$ Matter Partition:** Contrasts cuboctahedral ($\{0,2,4,6\}$) vs. dodecahedral ($3\pm\sqrt{5}$, $\omega_+/\omega_- = \phi^2 = 2.618034$) partial screening ($0 \le s \le 1$), maps refractive slowdown ($n_{\mathrm{eff}} = 1.723 \to 55.426$), verifies Brillouin zone-edge negative effective mass ($m_{\mathrm{eff}} < 0$), models Bragg-elongated dispersion ($m_{\mathrm{eff}}^{-1}: +0.8177 \to -0.1552$), confirms horizon trapping ($s \to 1 \implies v_g \to 0$), and verifies the $5:1$ cosmic sector split ($H_n = 5\,C(n) + 2$). |
+| **Lab 10** | Paper XII | **Cosmological Projection, Primordial Shell Freeze-Out ($5+n^{-2}$), Hubble ($H_0$) & $S_8$ Tensions, and LISA Geometry:** Extends Lab 2's discrete-to-continuum elliptic perimeter overshoot ($e \in [0.95, 0.98]$, hitting $5.361:1$ at $e = 0.968$), models Boltzmann-weighted low-$n$ primordial shell freeze-out ($10\text{--}25\%$ $n=1$ mix $\implies 5.325\text{--}5.438:1$), derives pre-recombination plasma screening ($s_{\mathrm{CMB}} \in [1.3\%, 1.9\%]$) to resolve the $H_0$ tension ($67.40 \to 73.04\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$), applies zone-edge Bragg group-velocity damping ($k_{\mathrm{Bragg}} \in [0.38, 0.48]\ h\,\mathrm{Mpc}^{-1}$) to suppress $S_8$ ($0.832 \to 0.743$), and evaluates normalized multipole anisotropy across LISA test-mass polyhedra ($17.00\%$ cube vs.\ $4.40\%$ tetrahedron vs.\ $0.00\%$ cuboctahedron). |
 
 ---
 
@@ -53,9 +57,9 @@ Running **Lab 9**  numerically verifies how partial and full radial screening ($
    jupyter notebook Pi_Relativity_Interactive_Lab.ipynb
 
    
-## Complete Eleven-Paper Treatise Reading Order
+## Complete Twelve-Paper Treatise Reading Order
 
-All Eleven papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
+All Twelve papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
 
 | Paper | Title | Core Derivations & Benchmarks | Zenodo Archive |
 | :--- | :--- | :--- | :--- |
@@ -70,6 +74,8 @@ All Eleven papers are published open-access in the [Zenodo Pi Relativity Communi
 | **Paper IX** | *Atomic Shell Structure and Chiral Entanglement in Pi Relativity: Discrete Origin of the Periodic Table and Bell Correlations* | Derives $2n^2$ Periodic Table shells, $+4$ sub-shell steps ($4l+2$), $H_n = 5C(n)+2$ cuboctahedral sector partitioning, $Z_{\mathrm{eff}}$ strain screening, and CHSH Bell violations ($S = 2\sqrt{2}$) from $\chi_A + \chi_B = 0$ conservation without superluminal signaling. | [DOI: 10.5281/zenodo.25077071](https://doi.org/10.5281/zenodo.25077071)|
 | **Paper X** | *Light as a Zero-Chirality Tick Ripple in Pi Relativity: Discrete Electrodynamics, Null Proper Time, and the Double-Cover Uncertainty Floor* | Derives $c = \Delta x / \Delta t$ invariance and null proper time ($\Delta\tau = 0$) from $\chi = 0$ seam fusion ($e^{+i\pi}\cdot e^{-i\pi} = +1$), arrival-only quantum indistinguishability, transverse vacuum vs.\ longitudinal shell polarization duality, second-order discrete Maxwell Poynting flux ($\nabla_{\mathrm{disc}}\cdot\mathbf{B} = 0$), and the two-stage uncertainty bound $\Delta x\,\Delta p \ge \hbar/2 = h/(4\pi)$. | [DOI: 10.5281/zenodo.25168157](https://doi.org/10.5281/zenodo.25168157) |
 | **Paper XI** | *Polyhedral Screening Shells in Pi Relativity: Cuboctahedral Confinement, Refractive Media, Negative Effective Mass, Horizon Trapping, and the 5 : 1 Cosmic Matter Partition* | Derives microscopic shell screening ($s \in [0,1]$) and reversible seam absorption ($\Delta\chi=0$), proves pentagonal dodecahedral modes ($3\pm\sqrt{5}$) fail standing-wave closure until $s=1$, distinguishes linear ledger ticks from quadratic round-trip observables ($\omega^2, n^2, \psi ^2$), derives causal refractive slowdown ($n_{\mathrm{eff}} > 1$), bounded negative effective mass ($m_{\mathrm{eff}} < 0$), anisotropic inertia ($m_{\mathrm{eff},\parallel} \neq m_{\mathrm{eff},\perp}$), constant-tick horizon trapping ($v_g \to 0$), and the $5.00:1$ cosmic matter split ($H_n = 5\,C(n)+2$). | [DOI: 10.5281/zenodo.25277180](https://doi.org/10.5281/zenodo.25277180) | 
+| **Paper XII** | *Cosmological Projection in Pi Relativity: Discrete Elliptic Overshoot, Primordial Shell Freeze-Out ($5 + n^{-2}$), the Hubble and $S_8$ Tensions, and LISA Test-Mass Geometry* | Resolves three major cosmological discrepancies as continuum projection biases of the discrete $N=4$ cuboctahedral ledger: (i) explains Planck's $\Omega_c/\Omega_b \approx 5.36:1$ ratio via $4:1$ tidal-filament elliptic perimeter overshoot ($+7.217\%$ at $e=0.968$) and Boltzmann-suppressed primordial shell freeze-out ($5+n^{-2}$ across $n=1,2$); (ii) reconciles Planck ($67.40$) and local SH0ES ($73.04\ \mathrm{km\,s^{-1}\,Mpc^{-1}}$) Hubble rates via pre-recombination plasma screening ($s_{\mathrm{CMB}} = 1.61\%$); (iii) resolves the $S_8$ clustering tension ($0.832 \to 0.743$) via Brillouin zone-edge Bragg damping ($k_{\mathrm{Bragg}} = 0.42\ h\,\mathrm{Mpc}^{-1}$); and (iv) demonstrates how $12$-vertex cuboctahedral isotropy eliminates the $17.00\%$ $\cos 4\theta$ corner-fringing anisotropy of cubic test masses for ESA's $2035$ LISA mission. | [DOI: 10.5281/zenodo.25371731](https://doi.org/10.5281/zenodo.25371731) |
+
 
 ---
 
@@ -80,7 +86,7 @@ If you reference the *Pi Relativity* treatise or software suite, please cite:
 ```bibtex
 @misc{mcclure2026pirelativity,
   author       = {McClure, James E.},
-  title        = {Pi Relativity: The Transcendental Arithmetic of the Cosmos (Papers I--XI & Interactive Benchmark Suite v1.6.0)},
+  title        = {Pi Relativity: The Transcendental Arithmetic of the Cosmos (Papers I--XII & Interactive Benchmark Suite v1.7.0)},
   year         = {2026},
   publisher    = {Zenodo},
   doi          = {10.5281/zenodo.24658117},
