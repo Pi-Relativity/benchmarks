@@ -39,6 +39,8 @@ The Pi Relativity framework derives relativistic kinematics, discrete electrodyn
 | **Lab 11** | Paper XIII | Strong-Force Confinement, $C_3$ Eisenstein Phase Algebra ($\mathbb{Z}[\omega]$), $\sqrt{2}\ \mathrm{fm}$ Pion Range, Deuteron Binding, and All 7 Nuclear Magic Numbers|
 | **Lab 12** | Paper XIV | **Electroweak Symmetry Breaking, Lepton Generations, PMNS Mixing & Weak Half-Lives:** Partitions the $13$ rotational axes of the $N=4$ cuboctahedron into $3$ square-face weak axes and $4$ triangular neutrino axes, verifying $\sin^2\theta_W = 3/13$, $(M_W, M_Z, M_H)$, the $v/28^2$ Koide lepton masses, muon/neutron decay half-lives, PMNS angles, and 3D polyhedral axis geometry. |
 | **Lab 13** | Paper XV | **Polyhedral Quark Mass Ladder, Heavy Koide Triad, Unitary CKM Matrix & Radiative Neutron Decay:** Derives all six quark masses ($u, d, s, c, b, t$) and scans nearby polyhedral denominators, verifies $Q_K(c,b,t) = 0.6695$ above $\Lambda_{\mathrm{QCD}}$, constructs the unitary $3 \times 3$ CKM matrix with $\delta_{\mathrm{CP}} = \arccos(5/12)$ and $J_{\mathrm{CP}} = 3.09 \times 10^{-5}$, and resolves $t_{1/2}^n = 613.4\ \mathrm{s}$ ($0.74\%$). |
+| **Lab 14** | Paper XVI | Scalar Higgs sector ($\lambda_H^{(0)} = 1/8$, $M_H = 125.21\ \mathrm{GeV}$, $\kappa_\lambda = 1.00568$), Stella Octangula ($T_+ \oplus T_-$) duality & interactive 3D COLLADA model (`assets/3d/Figure_1.dae`), baryogenesis ($\eta_B = 6.18 \times 10^{-10}$), 9-channel Higgs branching ratios, 17-particle mass hierarchy, and RG vacuum stability below $\Lambda_{\mathrm{cell}} = 305.1\ \mathrm{TeV}$ |
+
 
 ---
 
