@@ -1,4 +1,4 @@
-# Pi Relativity Simulation Suite (2.0.0)
+# Pi Relativity Simulation Suite (2.1.0)
 Numerical verification labs and benchmark figures accompanying the **Pi Relativity Research Series** by **James E. McClure** 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Pi-Relativity/benchmarks/blob/main/Pi_Relativity_Interactive_Lab.ipynb)
@@ -14,15 +14,32 @@ The Pi Relativity framework derives relativistic kinematics, discrete electrodyn
 
 ---
 
-### Key numerical benchmarks verified in Lab 13 (Paper XV):
-* **Polyhedral Quark Mass Ladder ($u, d, s, c, b, t$):** Anchoring $v = 246.22\ \mathrm{GeV}$ and $\epsilon_{\mathrm{proj}} = 0.02841$ fixes $m_t = (v/\sqrt{2})(1 - \tfrac{1}{3}\epsilon_{\mathrm{proj}}) = 172.46\ \mathrm{GeV}$ ($0.14\%$), $m_b = (v/60)(1 + \tfrac{2}{3}\epsilon_{\mathrm{proj}}) = 4.181\ \mathrm{GeV}$ ($0.03\%$), $m_c = (v/192)(1 - \tfrac{1}{3}\epsilon_{\mathrm{proj}}) = 1.270\ \mathrm{GeV}$ ($0.02\%$), $m_s = (8v/28^3)(1 + \tfrac{3}{2}\epsilon_{\mathrm{proj}}) = 93.55\ \mathrm{MeV}$ ($0.16\%$), $m_d = (8v/28^4)\tfrac{3}{2}(1 - \epsilon_{\mathrm{proj}}) = 4.670\ \mathrm{MeV}$ ($<0.01\%$), and $m_u = (8v/28^4)\tfrac{2}{3} = 2.136\ \mathrm{MeV}$ ($1.11\%$).
-* **Heavy-Quark $120^\circ$ Koide Triad Above $\Lambda_{\mathrm{QCD}}$:** Above the Paper XIII confinement scale $\Lambda_{\mathrm{QCD}} = 214.3\ \mathrm{MeV}$, the unconfined triplet $(c, b, t)$ preserves $Q_K(c,b,t) = 0.6695 \approx 2/3$ ($0.42\%$).
-* **Full $3 \times 3$ Unitary CKM Matrix & CP Violation:** Polyhedral counts ($\sin\theta_{12} = 1/\sqrt{20}$, $\sin\theta_{23} = 1/24$, $\sin\theta_{13} = 1/270$) paired with $\delta_{\mathrm{CP}} = \arccos(5/12) = 65.38^\circ$ reproduce the unitary CKM matrix ($\|V^\dagger V - I\|_{\max} < 10^{-15}$), Jarlskog invariant $J_{\mathrm{CP}} = 3.09 \times 10^{-5}$ ($0.26\%$), and unitarity angle $\sin 2\beta = 0.715$.
-* **Radiative Neutron Half-Life Resolution:** Combining three-generation $|V_{ud}| = 0.97467$ with $(1 + \epsilon_{\mathrm{proj}})$ shifts $t_{1/2}^n$ from $630.8\ \mathrm{s}$ (Paper XIV) to $613.4\ \mathrm{s}$ ($0.74\%$ vs.\ $608.9\ \mathrm{s}$).
+### Key Numerical Benchmarks Verified in Lab 14 (Paper XVI)
+
+| Observable / Quantity | $N=4$ Ledger Derivation | Predicted | Empirical / SM Benchmark | Rel. Error |
+| :--- | :--- | :---: | :---: | :---: |
+| **Higgs Boson Mass ($M_H$)** | $\tfrac{v}{2}\left(1 + \tfrac{3}{5}\epsilon_{\mathrm{proj}}\right)$ | $125.21\ \mathrm{GeV}$ | $125.20 \pm 0.11\ \mathrm{GeV}$ (PDG) | $0.01\%$ |
+| **Higgs Quartic Coupling ($\lambda_H$)** | $\tfrac{1}{8}\left(1 + \tfrac{3}{5}\epsilon_{\mathrm{proj}}\right)^2$ | $0.12929$ | $0.12928$ (SM) | $0.01\%$ |
+| **Trilinear Self-Coupling Modifier ($\kappa_\lambda$)** | $1 + \tfrac{1}{5}\epsilon_{\mathrm{proj}}$ | $1.00568$ | $1.00$ (SM) | $+0.57\%$ |
+| **Higgs Total Decay Width ($\Gamma_H$)** | $\sum_i \Gamma(H \to X_i)$ ($10{,}000$-sample MC) | $4.099 \pm 0.012\ \mathrm{MeV}$ | $4.070 \pm 0.040\ \mathrm{MeV}$ (LHCHWG) | $0.71\%$ |
+| **$\mathrm{BR}(H \to b\bar{b})$** | $m_b = 4.181\ \mathrm{GeV}$ | $58.11\%$ | $58.24\%$ | $0.22\%$ |
+| **$\mathrm{BR}(H \to WW^*)$** | $M_W = 80.321\ \mathrm{GeV}$ | $21.55\%$ | $21.37\%$ | $0.84\%$ |
+| **$\mathrm{BR}(H \to gg)$** | Top/bottom loop ($m_t, m_b$) | $8.18\%$ | $8.19\%$ | $0.12\%$ |
+| **$\mathrm{BR}(H \to \tau^+\tau^-)$** | $m_\tau = 1.7784\ \mathrm{GeV}$ | $6.25\%$ | $6.27\%$ | $0.32\%$ |
+| **$\mathrm{BR}(H \to c\bar{c})$** | $m_c = 1.270\ \mathrm{GeV}$ | $2.88\%$ | $2.89\%$ | $0.35\%$ |
+| **$\mathrm{BR}(H \to ZZ^*)$** | $M_Z = 91.193\ \mathrm{GeV}$ | $2.64\%$ | $2.62\%$ | $0.76\%$ |
+| **$\mathrm{BR}(H \to \gamma\gamma)$** | $W/t$ loop interference | $2.265 \times 10^{-3}$ | $2.270 \times 10^{-3}$ | $0.22\%$ |
+| **$\mathrm{BR}(H \to Z\gamma)$** | $W/t$ loop interference | $1.542 \times 10^{-3}$ | $1.533 \times 10^{-3}$ | $0.59\%$ |
+| **$\mathrm{BR}(H \to \mu^+\mu^-)$** | $m_\mu = 105.67\ \mathrm{MeV}$ | $2.177 \times 10^{-4}$ | $2.176 \times 10^{-4}$ | $0.05\%$ |
+| **Cosmic Baryon-to-Photon Ratio ($\eta_B$)** | $\kappa_{\mathrm{sph}}\,J_{\mathrm{CP}}$ ($\delta_{\mathrm{CP}} = \arccos\tfrac{5}{12}$) | $6.18 \times 10^{-10}$ | $(6.12 \pm 0.04) \times 10^{-10}$ (Planck) | $1.0\%$ |
+| **Light-Quark Mass Ratio ($m_u / m_d$)** | $\tfrac{4}{9(1 - \epsilon_{\mathrm{proj}})}$ | $0.4574$ | $0.465 \pm 0.024$ (FLAG) | $0.3\sigma$ |
+| **Custodial Top Loop Shift ($\Delta\rho_t$)** | $3 G_F m_t^2 / (8\sqrt{2}\pi^2)$ | $+0.00932$ | $+0.00934$ (SM) | $0.26\%$ |
+| **Discrete UV Cell Cutoff ($\Lambda_{\mathrm{cell}}$)** | $v / \epsilon_{\mathrm{proj}}^2$ ($\lambda_H(\Lambda_{\mathrm{cell}}) = +0.0054 > 0$) | $305.1\ \mathrm{TeV}$ | Vacuum stable ($< 488.0\ \mathrm{TeV}$) | Exact |
+
 
 ---
 
-## Overview of Interactive Labs (`Labs 1–13`)
+## Overview of Interactive Labs (`Labs 1–14`)
 
 | Lab | Companion Paper(s) | Core Physics & Discrete Ledger Verification |
 | :--- | :--- | :--- |
@@ -46,7 +63,7 @@ The Pi Relativity framework derives relativistic kinematics, discrete electrodyn
 
 ## Quick Start
 
-1. **Run in Google Colab (Recommended):** Click the **Open In Colab** badge above and select **Runtime → Run all** to execute Labs 1–12 and generate all publication figures.
+1. **Run in Google Colab (Recommended):** Click the **Open In Colab** badge above and select **Runtime → Run all** to execute Labs 1–14 and generate all publication figures.
 2. **Run Locally:**
    ```bash
    git clone https://github.com
@@ -55,9 +72,9 @@ The Pi Relativity framework derives relativistic kinematics, discrete electrodyn
    jupyter notebook Pi_Relativity_Interactive_Lab.ipynb
 
    
-## Complete Fifteen-Paper Treatise Reading Order
+## Complete Sixteen-Paper Treatise Reading Order
 
-All Fifteen papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
+All Sixteen papers are published open-access in the [Zenodo Pi Relativity Community](https://zenodo.org/communities/pi-relativity):
 
 | Paper | Title | Core Derivations & Benchmarks | Zenodo Archive |
 | :--- | :--- | :--- | :--- |
@@ -76,6 +93,8 @@ All Fifteen papers are published open-access in the [Zenodo Pi Relativity Commun
 | **Paper XIII** | **Strong-Force Confinement in Pi Relativity:** *$C_3$ Eisenstein Phase Algebra, Hadronic Scales, and Nuclear Magic Numbers on the Discrete $N=4$ Ledger* | Extends the discrete $N = 4$ cuboctahedral ledger to Quantum Chromodynamics and nuclear structure: (i) introduces $C_3$ Eisenstein phase algebra ($\mathbb{Z}[\omega]$, $1 + \omega + \omega^2 = 0$) to prove linear flux-tube confinement ($\sigma_{\mathrm{lat}} = 2\pi\hbar c / (\sqrt{2}\,a_{\mathrm{cell}}^2) = 876.70\ \mathrm{MeV\,fm^{-1}}$) for open quark states and $\|Q\|^2 = 0$ freedom for color singlets; (ii) derives the $\sqrt{2}\,a_{\mathrm{cell}} = 1.4142\ \mathrm{fm}$ Yukawa pion range ($0.03\%$ match to $\hbar c / m_{\pi^\pm} = 1.4138\ \mathrm{fm}$), the $120^\circ$ ($e = \sqrt{3}/2$) elliptic-projected proton charge radius ($r_p^{\mathrm{proj}} = 0.8414\ \mathrm{fm}$), and $\Delta(1232)\text{--}N(939)$ hyperfine splitting ($292.87\ \mathrm{MeV}$); and (iii) reproduces forward deuteron binding ($E_B = 2.2255\ \mathrm{MeV}$) and all seven empirical nuclear magic numbers ($2, 8, 20, 28, 50, 82, 126$) from nested polyhedral closures without fitted spin-orbit parameters.|[`DOI:10.5281/zenodo.25467470`](https://doi.org/10.5281/zenodo.25467470)|
 | **Paper XIV** | **Weak-Force Unification in Pi Relativity:** *Part I - Electroweak Symmetry Breaking, Lepton Generations, and Decay Half-Lives on the Discrete $N=4$ Ledger* | Derives electroweak mixing ($\sin^2\theta_W = 3/13$) and boson masses $(M_W, M_Z, M_H)$ from $C_2$ square-face transitions on the $13$-axis cuboctahedron, fixes the charged-lepton Koide scale $M_0^2 = v/28^2$, evaluates muon/neutron weak half-lives, and predicts PMNS neutrino mixing ($\sin^2\theta_{23} = 4/7$, $\sin^2\theta_{12} = 0.3049$, $\sin^2\theta_{13} = 1/45$) and normal-ordering mass splittings. | [`DOI:10.5281/zenodo.25562444`](https://doi.org/10.5281/zenodo.25562444) |
 | **Paper XV** | **Weak-Force Unification in Pi Relativity:** *Part II - Quark Masses, CKM Mixing, and Polyhedral Shape Arithmetic on the Discrete $N=4$ Ledger* | Extends the $N=4$ cuboctahedral ledger and radix-6 shape grammar across all six quark flavors ($m_u$ through $m_t$), establishes the heavy-quark $(c, b, t)$ Koide triad above $\Lambda_{\mathrm{QCD}}$, derives the full $3 \times 3$ unitary CKM matrix ($\delta_{\mathrm{CP}} = \arccos(5/12)$, $J_{\mathrm{CP}} = 3.09 \times 10^{-5}$, $\sin 2\beta = 0.715$), and resolves the free-neutron $\beta$-decay half-life to $613.4\ \mathrm{s}$ ($0.74\%$). | [`DOI:10.5281/zenodo.25607473`](https://doi.org/10.5281/zenodo.25607473) |
+| **Paper XVI** | *The Scalar Higgs Sector, Stella Octangula Duality, and Standard Model Unification in Pi Relativity* (Standard Model Unification, Part III — Final) | Stella Octangula ($T_+ \oplus T_-$) matter–antimatter duality & octahedral waist ($\mathcal{O}_6$), baryogenesis ($\eta_B = 6.18 \times 10^{-10}$, $1.0\%$), scalar Higgs sector ($\lambda_H^{(0)} = 1/8$, $M_H = 125.21\ \mathrm{GeV}$, $\kappa_\lambda = 1.00568$, $\Gamma_H = 4.099\ \mathrm{MeV}$, 9 decay BRs), 17-particle mass hierarchy, and RG vacuum stability below $\Lambda_{\mathrm{cell}} = 305.1\ \mathrm{TeV}$. | [`DOI:10.5281/zenodo.25731663`](https://doi.org/10.5281/zenodo.25731663)|
+
 
 
 ---
